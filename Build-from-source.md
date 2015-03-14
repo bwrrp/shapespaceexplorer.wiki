@@ -5,7 +5,7 @@ ShapeSpace explorer was developed on Windows, but uses only cross-platform libra
 ShapeSpace explorer makes use of a number of software libraries, which will need to be installed and/or compiled before the application can be built. Please refer to the documentation provided with these libraries for details on how to do this.
 
   * [VTK](http://www.vtk.org/)
-  * [Qt](http://qt.nokia.com/)
+  * [Qt](http://www.qt.io/)
   * [NQVTK](http://github.com/bwrrp/nqvtk) and the [NQVTK-gui-qt](http://github.com/bwrrp/nqvtk-qt) support library.
   * [IT++](http://itpp.sourceforge.net/)
 
